@@ -6,6 +6,8 @@ Tek bir train/test bölmesi modelin başarısını ne kadar güvenilir ölçer?
 ## Veri kaynağı
 scikit-learn içindeki Breast Cancer Wisconsin (Diagnostic) veri seti (kaynak: UCI, CC BY 4.0, anonim): https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
 
+Erişim tarihi: 22.12.2026
+
 ## Çalıştırma
     pip install -r requirements.txt
     python kfold.py
